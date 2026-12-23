@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lewlu</title>
+<meta name="description" content="Lewlu: share a window, a tab or your whole screen in HD and watch together, with chat and voice.">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob: mediastream:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' wss://0.peerjs.com https://0.peerjs.com ws://localhost:* ws://127.0.0.1:*; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+<a class="logo" href="#" aria-label="Lewlu home"><i></i>Lewlu</a>
+<span id="net" hidden>Reconnecting</span>
+<a class="av" id="meb" href="#me" aria-label="Your name and settings"></a>
+</header>
+<main id="view"><section class="band"><h1>Press play together</h1><p class="lead">Lewlu needs JavaScript switched on in this browser.</p></section></main>
+<dialog id="dlg" aria-label="Lewlu dialog"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="voices" hidden></div>
+<script src="peerjs.min.js"></script>
+<script src="qr.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
