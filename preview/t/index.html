@@ -1,8 +1,0 @@
-<!doctype html><meta name=robots content=noindex><title>test</title><style>body{margin:0;background:#000}iframe{width:49%;height:95vh}</style><iframe id=a allow="autoplay;microphone"></iframe><iframe id=b allow="autoplay;microphone"></iframe><script>
-const W=x=>document.getElementById(x).contentWindow,D=x=>W(x).document,sl=ms=>new Promise(r=>setTimeout(r,ms));
-async function mk(id,hash){const f=document.getElementById(id);f.src='r.html'+hash;await new Promise(r=>f.onload=r);await sl(500);D(id).querySelector('#nn').value=id=='a'?'Mia':'Dan';D(id).querySelector('#nf .btn.p').click();await sl(400)}
-async function setup(u){await mk('a','');D('a').querySelector('[data-act=start]').click();await sl(4000);await mk('b',W('a').location.hash);await sl(5000);return[W('a').__lewlu.S.status,W('b').__lewlu.S.status]}
-let ev=[];function hook(){for(const x of['a','b']){const T=W(x).__lewlu.Wt;for(const k of['play','pause','seek','yst']){const f=T[k];T[k]=(...q)=>{ev.push([Date.now()%1e6,x,k,q[0]&&+(+q[0]).toFixed(2),+T.time().toFixed(2)]);return f(...q)}}}}
-const g=()=>{const p=x=>W(x).__lewlu.Wt.time();return+(p('a')-p('b')).toFixed(3)};
-async function watch(ms){const o=[];const t=Date.now();while(Date.now()-t<ms){o.push([Date.now()%1e6,g(),W('a').__lewlu.Wt.st[1]+W('b').__lewlu.Wt.st[1]]);await sl(400)}return o}
-</script>
